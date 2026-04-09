@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+kivy_venv/
+venv/
+env/
+ENV/
+
+# Buildozer files
+.buildozer/
+bin/
+
+# Kivy
+*.pyc
+*.pyo
+
+# Local storage
+user_data.json
+
+# Audio files
+*.wav
+*.mp3
+*.m4a
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Documentation folder
+docs/
+
+# Test files
+tests/
+
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
